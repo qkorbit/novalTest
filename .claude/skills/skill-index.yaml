@@ -1,0 +1,1222 @@
+generated_at: '2026-04-25T07:25:11.000000Z'
+total_skills: 393
+categories:
+  01-character:
+    name: 角色/人设类 (Character & Persona)
+    path: .claude/skills/01-character/
+    skills:
+    - name: aloof-character-design
+      title: 清冷人设不背景板
+      file: aloof-character-design.md
+    - name: big-boss-design
+      title: 大BOSS设计
+      file: big-boss-design.md
+    - name: brainstorm-three-questions
+      title: 开脑洞三问
+      file: brainstorm-three-questions.md
+    - name: character-behavior-logic
+      title: 人物立场与反应
+      file: character-behavior-logic.md
+    - name: character-biography
+      title: 人物小传
+      file: character-biography.md
+    - name: character-boundary
+      title: 人设分寸感
+      file: character-boundary.md
+    - name: character-change-design
+      title: 角色转变设计
+      file: character-change-design.md
+    - name: character-charm-design
+      title: 角色魅力塑造
+      file: character-charm-design.md
+    - name: character-conflict-design
+      title: 人设冲突设计
+      file: character-conflict-design.md
+    - name: character-consistency-design
+      title: 立人设不崩
+      file: character-consistency-design.md
+    - name: character-day-rehearsal
+      title: 角色一天预演
+      file: character-day-rehearsal.md
+    - name: character-distinctiveness
+      title: 角色辨识度
+      file: character-distinctiveness.md
+    - name: character-flaw-design
+      title: 人物缺点设计
+      file: character-flaw-design.md
+    - name: character-grounding
+      title: 人设落地写法
+      file: character-grounding.md
+    - name: character-label-method
+      title: 人设标签法
+      file: character-label-method.md
+    - name: character-trait-amplification
+      title: 人物特点放大
+      file: character-trait-amplification.md
+    - name: character-wants
+      title: 角色想要什么
+      file: character-wants.md
+    - name: cold-hearted-character
+      title: 凉薄角色塑造
+      file: cold-hearted-character.md
+    - name: competent-protagonist
+      title: 写出厉害主角
+      file: competent-protagonist.md
+    - name: contrast-character-design
+      title: 反差人设设计
+      file: contrast-character-design.md
+    - name: contrast-character
+      title: 反差人设
+      file: contrast-character.md
+    - name: contrast-charm-design
+      title: 反差萌设计
+      file: contrast-charm-design.md
+    - name: dual-protagonist-partner-design
+      title: 双主角搭档设计
+      file: dual-protagonist-partner-design.md
+    - name: extreme-scenario-character-test
+      title: 极端情境测人设
+      file: extreme-scenario-character-test.md
+    - name: fanfic-character-consistency
+      title: 同人人物不崩
+      file: fanfic-character-consistency.md
+    - name: fanfic-side-character-rise
+      title: 同人配角逆袭
+      file: fanfic-side-character-rise.md
+    - name: female-oriented-protagonist-positioning
+      title: 女性向主角代入
+      file: female-oriented-protagonist-positioning.md
+    - name: flawed-protagonist-opening
+      title: 主角缺陷不赶客
+      file: flawed-protagonist-opening.md
+    - name: gender-flip-rework
+      title: 性转改梗
+      file: gender-flip-rework.md
+    - name: gray-protagonist
+      title: 灰度主角写法
+      file: gray-protagonist.md
+    - name: hateable-villain-design
+      title: 恶毒反派塑造
+      file: hateable-villain-design.md
+    - name: heroic-man-portrayal
+      title: 英雄气概描写
+      file: heroic-man-portrayal.md
+    - name: humanize-side-characters
+      title: 把配角写成人
+      file: humanize-side-characters.md
+    - name: infinite-flow-protagonist
+      title: 无限流主角人设
+      file: infinite-flow-protagonist.md
+    - name: kindness-character-design
+      title: 善良人设
+      file: kindness-character-design.md
+    - name: likable-protagonist
+      title: 讨喜主角塑造
+      file: likable-protagonist.md
+    - name: lofty-protagonist
+      title: 高大上主角
+      file: lofty-protagonist.md
+    - name: main-cast-layout
+      title: 主要角色布局
+      file: main-cast-layout.md
+    - name: male-lead-change
+      title: 男主因女主改变
+      file: male-lead-change.md
+    - name: minor-supporting-cast-setup
+      title: 小配角速设
+      file: minor-supporting-cast-setup.md
+    - name: multi-character-dialogue
+      title: 多人对话调度
+      file: multi-character-dialogue.md
+    - name: negative-trait-charm
+      title: 负面属性写带感
+      file: negative-trait-charm.md
+    - name: positive-character-framing
+      title: 角色魅力正面表达
+      file: positive-character-framing.md
+    - name: protagonist-early-appearance
+      title: 主角早点出场
+      file: protagonist-early-appearance.md
+    - name: protagonist-goal-design
+      title: 主角目标设计
+      file: protagonist-goal-design.md
+    - name: protagonist-no-self-sabotage
+      title: 主角不自找吃瘪
+      file: protagonist-no-self-sabotage.md
+    - name: protagonist-profile-template
+      title: 主角人设模板
+      file: protagonist-profile-template.md
+    - name: protagonist-starting-point
+      title: 主角起点设计
+      file: protagonist-starting-point.md
+    - name: real-person-reference
+      title: 真人参考物做人设
+      file: real-person-reference.md
+    - name: reference-problem-solving
+      title: 参考物找解法
+      file: reference-problem-solving.md
+    - name: rise-and-fall-arc
+      title: 人物盛衰线
+      file: rise-and-fall-arc.md
+    - name: sacrifice-choice-design
+      title: 牺牲抉择
+      file: sacrifice-choice-design.md
+    - name: self-discovery-arc
+      title: 自我发现线
+      file: self-discovery-arc.md
+    - name: shadiao-writing
+      title: 沙雕文写法
+      file: shadiao-writing.md
+    - name: side-character-attitude-reversal
+      title: 配角态度反转
+      file: side-character-attitude-reversal.md
+    - name: smart-conflict-design
+      title: 冲突不降智
+      file: smart-conflict-design.md
+    - name: stale-trope-blurb
+      title: 烂梗文案翻新
+      file: stale-trope-blurb.md
+    - name: su-character-design
+      title: 苏感人设
+      file: su-character-design.md
+    - name: supporting-cast-push
+      title: 配角推进剧情
+      file: supporting-cast-push.md
+    - name: supporting-character-design
+      title: 配角人设
+      file: supporting-character-design.md
+    - name: theme-character-design
+      title: 主题角色写法
+      file: theme-character-design.md
+    - name: tsundere-design
+      title: 傲娇塑造
+      file: tsundere-design.md
+    - name: villain-escalation
+      title: 反派递进使坏
+      file: villain-escalation.md
+    - name: villain-human-touch
+      title: 反派留一分人味
+      file: villain-human-touch.md
+    - name: villain-tier-design
+      title: 大小反派设定
+      file: villain-tier-design.md
+    - name: villain-turns-fan
+      title: 反派转粉
+      file: villain-turns-fan.md
+    - name: wedding-opening
+      title: 大婚开场写法
+      file: wedding-opening.md
+  02-romance:
+    name: 感情线/CP类 (Romance & Relationships)
+    path: .claude/skills/02-romance/
+    skills:
+    - name: adapt-tropes-to-modern-romance
+      title: 热门人设改现言
+      file: adapt-tropes-to-modern-romance.md
+    - name: attachment-style-reactions
+      title: 依恋类型写感情反应
+      file: attachment-style-reactions.md
+    - name: childhood-friends-timeline
+      title: 青梅竹马时间线切法
+      file: childhood-friends-timeline.md
+    - name: cp-chemistry-design
+      title: CP感塑造
+      file: cp-chemistry-design.md
+    - name: cp-contrast-design
+      title: CP反差设计
+      file: cp-contrast-design.md
+    - name: cp-dynamic-pattern
+      title: CP相处模式
+      file: cp-dynamic-pattern.md
+    - name: cp-pairing-design
+      title: CP人设搭配
+      file: cp-pairing-design.md
+    - name: cp-power-shift
+      title: CP主动权翻转
+      file: cp-power-shift.md
+    - name: cp-through-career-line
+      title: 事业线里刷CP
+      file: cp-through-career-line.md
+    - name: cp-value-scoring
+      title: CP感打分
+      file: cp-value-scoring.md
+    - name: crush-writing
+      title: 暗恋写法
+      file: crush-writing.md
+    - name: daily-romance-beats
+      title: 日常互动不流水账
+      file: daily-romance-beats.md
+    - name: daily-romance-friction
+      title: 生活磨合
+      file: daily-romance-friction.md
+    - name: dual-line-outline
+      title: 感情线事业线双线大纲
+      file: dual-line-outline.md
+    - name: falling-in-love-setup
+      title: 恋爱前动心铺垫
+      file: falling-in-love-setup.md
+    - name: forbidden-love-design
+      title: 禁忌之恋设计
+      file: forbidden-love-design.md
+    - name: forced-cp-arc
+      title: 捆绑CP写法
+      file: forced-cp-arc.md
+    - name: jealousy-sugar
+      title: 吃醋糖写法
+      file: jealousy-sugar.md
+    - name: main-cp-design
+      title: 主CP设计
+      file: main-cp-design.md
+    - name: melodrama-romance-outline
+      title: 狗血感情流大纲
+      file: melodrama-romance-outline.md
+    - name: misunderstanding-comedy
+      title: 误会喜剧冲突
+      file: misunderstanding-comedy.md
+    - name: multi-love-interest-threading
+      title: 买股文多线串联
+      file: multi-love-interest-threading.md
+    - name: mutual-help-romance
+      title: 互帮互助感情戏
+      file: mutual-help-romance.md
+    - name: non-cringey-romance-conflict
+      title: 感情冲突不矫情
+      file: non-cringey-romance-conflict.md
+    - name: plot-romance-integration
+      title: 剧情带动感情线
+      file: plot-romance-integration.md
+    - name: plot-vs-romance-focus
+      title: 剧情流还是感情流
+      file: plot-vs-romance-focus.md
+    - name: redemption-romance-line
+      title: 救赎文感情线
+      file: redemption-romance-line.md
+    - name: repeat-encounter-setting
+      title: 反复相遇设定
+      file: repeat-encounter-setting.md
+    - name: romance-beat-outline
+      title: 感情流大纲
+      file: romance-beat-outline.md
+    - name: romance-breakdown
+      title: 感情流扒文
+      file: romance-breakdown.md
+    - name: romance-career-outline
+      title: 感情事业双线大纲
+      file: romance-career-outline.md
+    - name: romance-conflict-design
+      title: 感情线矛盾设计
+      file: romance-conflict-design.md
+    - name: romance-conflict-escalation
+      title: 感情戏矛盾升级
+      file: romance-conflict-escalation.md
+    - name: romance-flirt-design
+      title: 感情戏撩感设计
+      file: romance-flirt-design.md
+    - name: romance-gourd-structure
+      title: 感情线葫芦结构
+      file: romance-gourd-structure.md
+    - name: romance-interaction-design
+      title: 男女主互动设计
+      file: romance-interaction-design.md
+    - name: romance-lead-positioning
+      title: 言情主角人设避雷
+      file: romance-lead-positioning.md
+    - name: romance-line-pacing
+      title: 感情线推进
+      file: romance-line-pacing.md
+    - name: romance-opening
+      title: 感情流开篇
+      file: romance-opening.md
+    - name: romance-push-pull
+      title: 男女主推拉
+      file: romance-push-pull.md
+    - name: romance-scene-imagery
+      title: 感情戏画面感
+      file: romance-scene-imagery.md
+    - name: romance-side-character-control
+      title: 感情流配角戏份控制
+      file: romance-side-character-control.md
+    - name: romance-subtext
+      title: 感情藏着写
+      file: romance-subtext.md
+    - name: romance-turning-point-design
+      title: 感情线转折点
+      file: romance-turning-point-design.md
+    - name: romantic-tension-beats
+      title: 暧昧互动打点
+      file: romantic-tension-beats.md
+    - name: second-chance-romance-order
+      title: 破镜重圆叙述顺序
+      file: second-chance-romance-order.md
+    - name: separation-reunion-romance
+      title: 分离重逢爱情线
+      file: separation-reunion-romance.md
+    - name: shared-danger-romance
+      title: 共患难升温
+      file: shared-danger-romance.md
+    - name: shura-conflict-design
+      title: 修罗场冲突设计
+      file: shura-conflict-design.md
+    - name: submission-dynamic
+      title: 臣服关系写法
+      file: submission-dynamic.md
+    - name: sweet-not-cringe
+      title: 写甜不尬
+      file: sweet-not-cringe.md
+    - name: sweet-romance-blurb
+      title: 甜宠文案模板
+      file: sweet-romance-blurb.md
+    - name: sweet-romance-external-conflict
+      title: 甜文外部冲突
+      file: sweet-romance-external-conflict.md
+    - name: sweet-romance-interaction
+      title: 甜宠互动设计
+      file: sweet-romance-interaction.md
+    - name: sweet-romance-mainline
+      title: 小甜文主线设计
+      file: sweet-romance-mainline.md
+    - name: sweet-then-knife
+      title: 甜后转刀
+      file: sweet-then-knife.md
+    - name: ten-chapter-romance-outline
+      title: 十章言情大纲
+      file: ten-chapter-romance-outline.md
+  03-plot:
+    name: 情节/故事结构类 (Plot & Story Structure)
+    path: .claude/skills/03-plot/
+    skills:
+    - name: amnesia-trope-design
+      title: 失忆梗设计
+      file: amnesia-trope-design.md
+    - name: anticipation-design
+      title: 期待感设计
+      file: anticipation-design.md
+    - name: arc-tone-outline
+      title: 卷纲基调设计
+      file: arc-tone-outline.md
+    - name: bao-dian-design
+      title: 爆点设计
+      file: bao-dian-design.md
+    - name: big-climax-layout
+      title: 大高潮排布
+      file: big-climax-layout.md
+    - name: career-conflict-choice
+      title: 事业线矛盾选择
+      file: career-conflict-choice.md
+    - name: career-line-breakdown
+      title: 事业线拆分
+      file: career-line-breakdown.md
+    - name: career-line-design
+      title: 事业线设计
+      file: career-line-design.md
+    - name: causal-chain-design
+      title: 因果链设计
+      file: causal-chain-design.md
+    - name: central-event-intensification
+      title: 中心事件加码
+      file: central-event-intensification.md
+    - name: character-driven-outline
+      title: 角色驱动大纲
+      file: character-driven-outline.md
+    - name: character-driven-plot
+      title: 人设推动剧情
+      file: character-driven-plot.md
+    - name: classic-story-template
+      title: 经典故事模板
+      file: classic-story-template.md
+    - name: conflict-pacing
+      title: 冲突节奏编排
+      file: conflict-pacing.md
+    - name: core-plot-extraction
+      title: 主干剧情提炼
+      file: core-plot-extraction.md
+    - name: countdown-crisis
+      title: 倒计时危机
+      file: countdown-crisis.md
+    - name: delayed-payoff-pacing
+      title: 吊胃口波折设计
+      file: delayed-payoff-pacing.md
+    - name: delayed-villain-reveal
+      title: 幕后反派铺垫
+      file: delayed-villain-reveal.md
+    - name: detailed-outline-bridging
+      title: 细纲事件串联
+      file: detailed-outline-bridging.md
+    - name: detailed-plot-outline
+      title: 剧情流细纲
+      file: detailed-plot-outline.md
+    - name: downward-spiral-arc
+      title: 人物失控堕落线
+      file: downward-spiral-arc.md
+    - name: draft-to-outline
+      title: 先写后扒大纲
+      file: draft-to-outline.md
+    - name: dual-line-convergence
+      title: 双线并轨
+      file: dual-line-convergence.md
+    - name: emotional-outline
+      title: 情绪大纲
+      file: emotional-outline.md
+    - name: ending-first-outline
+      title: 结局反推大纲
+      file: ending-first-outline.md
+    - name: event-escalation
+      title: 搞事升级
+      file: event-escalation.md
+    - name: foreshadow-tracking
+      title: 伏笔登记回收
+      file: foreshadow-tracking.md
+    - name: foreshadowing-design
+      title: 伏笔设计
+      file: foreshadowing-design.md
+    - name: game-style-outline
+      title: 游戏化剧情大纲
+      file: game-style-outline.md
+    - name: hanging-thread-pacing
+      title: 挂线回收节奏
+      file: hanging-thread-pacing.md
+    - name: hidden-line-setup
+      title: 暗线铺垫
+      file: hidden-line-setup.md
+    - name: idea-to-outline
+      title: 点子扩成大纲
+      file: idea-to-outline.md
+    - name: info-gap-expectation
+      title: 信息差制造期待感
+      file: info-gap-expectation.md
+    - name: mainline-plot-trimming
+      title: 围绕主线裁情节
+      file: mainline-plot-trimming.md
+    - name: mid-story-pacing
+      title: 中后期节奏续航
+      file: mid-story-pacing.md
+    - name: multi-line-outline
+      title: 多线大纲搭建
+      file: multi-line-outline.md
+    - name: one-line-mainline-outline
+      title: 一句话主线扩成大纲
+      file: one-line-mainline-outline.md
+    - name: one-page-outline
+      title: 一页大纲法
+      file: one-page-outline.md
+    - name: outline-beat-mapping
+      title: 大纲打点
+      file: outline-beat-mapping.md
+    - name: outline-character-template
+      title: 大纲人设模板
+      file: outline-character-template.md
+    - name: outline-pacing-curve
+      title: 大纲节奏曲线
+      file: outline-pacing-curve.md
+    - name: payoff-first-outline
+      title: 先抓爽点再做大纲
+      file: payoff-first-outline.md
+    - name: payoff-setup
+      title: 铺垫设计
+      file: payoff-setup.md
+    - name: plot-backward-character
+      title: 情节倒推人设
+      file: plot-backward-character.md
+    - name: plot-based-characterization
+      title: 用剧情立人设
+      file: plot-based-characterization.md
+    - name: plot-beyond-dialogue
+      title: 剧情不只靠对话
+      file: plot-beyond-dialogue.md
+    - name: plot-card-layout
+      title: 情节卡片排布
+      file: plot-card-layout.md
+    - name: plot-concentration
+      title: 剧情融合
+      file: plot-concentration.md
+    - name: plot-conflict-design
+      title: 情节矛盾设计
+      file: plot-conflict-design.md
+    - name: plot-emphasis-allocation
+      title: 情节详略安排
+      file: plot-emphasis-allocation.md
+    - name: plot-expansion
+      title: 剧情扩容
+      file: plot-expansion.md
+    - name: plot-flow-outline
+      title: 剧情流大纲
+      file: plot-flow-outline.md
+    - name: plot-flow-spine
+      title: 剧情流主轴
+      file: plot-flow-spine.md
+    - name: plot-layout
+      title: 剧情布局
+      file: plot-layout.md
+    - name: plot-payoff-design
+      title: 剧情爽点设计
+      file: plot-payoff-design.md
+    - name: plot-pressure-escalation
+      title: 压力升级
+      file: plot-pressure-escalation.md
+    - name: plot-push-pull
+      title: 剧情推拉
+      file: plot-push-pull.md
+    - name: plot-rise-fall-design
+      title: 剧情起伏设计
+      file: plot-rise-fall-design.md
+    - name: plot-splitting-expansion
+      title: 情节拆分扩写
+      file: plot-splitting-expansion.md
+    - name: premise-to-outline
+      title: 主梗扩成粗纲
+      file: premise-to-outline.md
+    - name: primary-secondary-conflict-outline
+      title: 主次矛盾排大纲
+      file: primary-secondary-conflict-outline.md
+    - name: qichengzhuanhe-outline
+      title: 起承转合大纲
+      file: qichengzhuanhe-outline.md
+    - name: repeated-plot-design
+      title: 重复情节写法
+      file: repeated-plot-design.md
+    - name: reverse-outline-breakdown
+      title: 拆书逆推大纲
+      file: reverse-outline-breakdown.md
+    - name: rising-curve-design
+      title: 上升曲线设计
+      file: rising-curve-design.md
+    - name: rough-outline-writing
+      title: 粗纲写法
+      file: rough-outline-writing.md
+    - name: start-small-story-scope
+      title: 故事别写太大
+      file: start-small-story-scope.md
+    - name: story-fit-character
+      title: 按故事做人设
+      file: story-fit-character.md
+    - name: story-positioning
+      title: 开文定位
+      file: story-positioning.md
+    - name: story-realism
+      title: 写出真实感
+      file: story-realism.md
+    - name: subplot-drives-mainline
+      title: 副线推动主线
+      file: subplot-drives-mainline.md
+    - name: suspense-hook-design
+      title: 悬念设计
+      file: suspense-hook-design.md
+    - name: suspense-longform-pacing
+      title: 悬疑长篇节奏
+      file: suspense-longform-pacing.md
+    - name: synopsis-outline-writing
+      title: 简介梗概大纲写法
+      file: synopsis-outline-writing.md
+    - name: task-node-outline
+      title: 任务节点大纲
+      file: task-node-outline.md
+    - name: three-wave-climax
+      title: 一波三折高潮
+      file: three-wave-climax.md
+    - name: turning-point-setup
+      title: 转折铺垫
+      file: turning-point-setup.md
+    - name: twist-clarity
+      title: 反转不写乱
+      file: twist-clarity.md
+    - name: unexpected-plot-turn
+      title: 意外推进剧情
+      file: unexpected-plot-turn.md
+  04-scene:
+    name: 场景/描写类 (Scene & Description)
+    path: .claude/skills/04-scene/
+    skills:
+    - name: argument-escalation
+      title: 撕逼戏写法
+      file: argument-escalation.md
+    - name: beauty-description
+      title: 外貌描写
+      file: beauty-description.md
+    - name: big-scene-detailing
+      title: 大场面细节写法
+      file: big-scene-detailing.md
+    - name: burst-scene-pacing
+      title: 爆发戏节奏
+      file: burst-scene-pacing.md
+    - name: character-driven-interaction
+      title: 从人设写互动
+      file: character-driven-interaction.md
+    - name: character-reaction-design
+      title: 人物反应设计
+      file: character-reaction-design.md
+    - name: cinematic-scene-writing
+      title: 画面感场景描写
+      file: cinematic-scene-writing.md
+    - name: comedic-info-delivery
+      title: 喜剧里塞关键信息
+      file: comedic-info-delivery.md
+    - name: daily-scene-conflict
+      title: 日常戏加冲突
+      file: daily-scene-conflict.md
+    - name: detail-atmosphere
+      title: 用细节写气氛
+      file: detail-atmosphere.md
+    - name: detail-timing
+      title: 细节描写时机
+      file: detail-timing.md
+    - name: detail-vs-summary
+      title: 详写略写
+      file: detail-vs-summary.md
+    - name: dialogue-split-reply
+      title: 对话拆句接话
+      file: dialogue-split-reply.md
+    - name: dou-bao-fu
+      title: 抖包袱写法
+      file: dou-bao-fu.md
+    - name: effective-interaction-design
+      title: 有效互动设计
+      file: effective-interaction-design.md
+    - name: emotion-priming
+      title: 情绪酝酿
+      file: emotion-priming.md
+    - name: entrance-characterization
+      title: 出场立人
+      file: entrance-characterization.md
+    - name: fight-scene-writing
+      title: 打戏写法
+      file: fight-scene-writing.md
+    - name: impact-scene-writing
+      title: 冲击画面描写
+      file: impact-scene-writing.md
+    - name: interaction-trope-design
+      title: 互动梗设计
+      file: interaction-trope-design.md
+    - name: key-point-description
+      title: 抓重点描写
+      file: key-point-description.md
+    - name: key-scene-first
+      title: 先写关键场面
+      file: key-scene-first.md
+    - name: key-scene-preheat
+      title: 重点剧情预热
+      file: key-scene-preheat.md
+    - name: long-take-scene-writing
+      title: 长镜头水剧情
+      file: long-take-scene-writing.md
+    - name: meaningful-action-beats
+      title: 有意义的动作描写
+      file: meaningful-action-beats.md
+    - name: modern-outfit-description
+      title: 现代服饰描写
+      file: modern-outfit-description.md
+    - name: pampered-scene-design
+      title: 被宠感设计
+      file: pampered-scene-design.md
+    - name: psychology-through-conflict
+      title: 用动作和冲突写心理
+      file: psychology-through-conflict.md
+    - name: scene-clarity
+      title: 场景写清楚
+      file: scene-clarity.md
+    - name: scene-detailing
+      title: 场景细化
+      file: scene-detailing.md
+    - name: scene-emotion-writing
+      title: 情绪场景怎么写
+      file: scene-emotion-writing.md
+    - name: scene-expansion
+      title: 场景展开
+      file: scene-expansion.md
+    - name: scene-multi-use
+      title: 一场戏多用
+      file: scene-multi-use.md
+    - name: scene-pruning
+      title: 场景取舍
+      file: scene-pruning.md
+    - name: scene-speed-control
+      title: 场景快慢控制
+      file: scene-speed-control.md
+    - name: scene-trope-branching
+      title: 场景梗发散
+      file: scene-trope-branching.md
+    - name: scenery-plot-integration
+      title: 景物融入剧情
+      file: scenery-plot-integration.md
+    - name: supporting-cast-no-scene-steal
+      title: 配角不抢戏
+      file: supporting-cast-no-scene-steal.md
+    - name: useless-scene-cut
+      title: 无用情节删除
+      file: useless-scene-cut.md
+  05-writing:
+    name: 写作技巧类 (Writing Techniques)
+    path: .claude/skills/05-writing/
+    skills:
+    - name: action-linking
+      title: 动作衔接
+      file: action-linking.md
+    - name: avoid-preachy
+      title: 避免说教
+      file: avoid-preachy.md
+    - name: backstory-insertion
+      title: 前史和回忆插入
+      file: backstory-insertion.md
+    - name: channel-protagonist-positioning
+      title: 女频男频主角定位
+      file: channel-protagonist-positioning.md
+    - name: complex-protagonist-check
+      title: 复杂主角落地检查
+      file: complex-protagonist-check.md
+    - name: dialogue-subtext
+      title: 潜文本对话
+      file: dialogue-subtext.md
+    - name: emotion-restraint
+      title: 情感留白写法
+      file: emotion-restraint.md
+    - name: emotion-through-action
+      title: 动作语言写情绪
+      file: emotion-through-action.md
+    - name: first-person-offstage-reveal
+      title: 第一人称写没看见的事
+      file: first-person-offstage-reveal.md
+    - name: flashback-writing
+      title: 倒叙闪回写法
+      file: flashback-writing.md
+    - name: flat-narrative-diagnosis
+      title: 平铺直叙诊断
+      file: flat-narrative-diagnosis.md
+    - name: flawed-character-redemption
+      title: 污点角色洗白
+      file: flawed-character-redemption.md
+    - name: imagination-serves-plot
+      title: 想象力服务情节
+      file: imagination-serves-plot.md
+    - name: immersion-boost
+      title: 增强代入感
+      file: immersion-boost.md
+    - name: info-release-pacing
+      title: 信息量节奏控制
+      file: info-release-pacing.md
+    - name: inner-monologue-pacing
+      title: 心理描写比例控制
+      file: inner-monologue-pacing.md
+    - name: jump-cut-pacing
+      title: 跳笔转场
+      file: jump-cut-pacing.md
+    - name: key-point-repetition
+      title: 重点反复写法
+      file: key-point-repetition.md
+    - name: language-barrier-writing
+      title: 语言不通怎么写
+      file: language-barrier-writing.md
+    - name: lean-pacing
+      title: 少水节奏
+      file: lean-pacing.md
+    - name: meme-control
+      title: 玩梗不过界
+      file: meme-control.md
+    - name: multi-pov-switching
+      title: 多视角切换不乱
+      file: multi-pov-switching.md
+    - name: narrative-breakdown-training
+      title: 叙事拆解训练
+      file: narrative-breakdown-training.md
+    - name: narrative-ellipsis
+      title: 留白写法
+      file: narrative-ellipsis.md
+    - name: narrative-logic-fix
+      title: 叙述逻辑梳理
+      file: narrative-logic-fix.md
+    - name: narrative-order-choice
+      title: 叙事顺序选择
+      file: narrative-order-choice.md
+    - name: outer-inner-contrast
+      title: 表里反差写法
+      file: outer-inner-contrast.md
+    - name: pov-switching-control
+      title: 视角切换控制
+      file: pov-switching-control.md
+    - name: pov-switching
+      title: 视角切换
+      file: pov-switching.md
+    - name: protagonist-mystery
+      title: 主角神秘感写法
+      file: protagonist-mystery.md
+    - name: protagonist-pov
+      title: 主角视角写法
+      file: protagonist-pov.md
+    - name: reading-barrier-check
+      title: 阅读障碍排查
+      file: reading-barrier-check.md
+    - name: s-curve-pacing
+      title: 紧凑剧情S型曲线
+      file: s-curve-pacing.md
+    - name: scene-transition-writing
+      title: 场景转场写法
+      file: scene-transition-writing.md
+    - name: show-tell-balance
+      title: 直写和白描怎么选
+      file: show-tell-balance.md
+    - name: story-entry-pov
+      title: 从谁视角写
+      file: story-entry-pov.md
+    - name: story-first-techniques
+      title: 先故事后技巧
+      file: story-first-techniques.md
+    - name: story-logic-line
+      title: 行文逻辑线
+      file: story-logic-line.md
+    - name: tone-consistency
+      title: 故事气氛统一
+      file: tone-consistency.md
+    - name: tone-shift-buffer
+      title: 文风转型缓冲
+      file: tone-shift-buffer.md
+  06-webnovel:
+    name: 网文特色/爽文类 (Webnovel Tropes)
+    path: .claude/skills/06-webnovel/
+    skills:
+    - name: backing-usage
+      title: 后台怎么用
+      file: backing-usage.md
+    - name: face-slap-and-surprise-upgrade
+      title: 打脸和意外升级
+      file: face-slap-and-surprise-upgrade.md
+    - name: face-slap-payoff
+      title: 打脸爽点设计
+      file: face-slap-payoff.md
+    - name: face-slap-pov-control
+      title: 打脸场景别开上帝视角
+      file: face-slap-pov-control.md
+    - name: gain-first-outline
+      title: 先定主角收获再排情节
+      file: gain-first-outline.md
+    - name: golden-finger-design
+      title: 金手指设定
+      file: golden-finger-design.md
+    - name: golden-finger-limits
+      title: 金手指加限制
+      file: golden-finger-limits.md
+    - name: progression-payoff
+      title: 升级线设计
+      file: progression-payoff.md
+    - name: quick-transmigration-scum-slap
+      title: 快穿虐渣
+      file: quick-transmigration-scum-slap.md
+    - name: revenge-scale-control
+      title: 报复桥段尺度控制
+      file: revenge-scale-control.md
+    - name: shuang-point-design
+      title: 爽点设计
+      file: shuang-point-design.md
+    - name: shuang-point-mainline
+      title: 爽点主线统一
+      file: shuang-point-mainline.md
+    - name: shuangwen-romance-line
+      title: 爽文里穿插感情线
+      file: shuangwen-romance-line.md
+    - name: shuangwen-twist-design
+      title: 爽文反转不伤爽
+      file: shuangwen-twist-design.md
+    - name: spring-pacing
+      title: 弹簧式爽文节奏
+      file: spring-pacing.md
+    - name: su-qiang-payoff
+      title: 苏强爽感展现
+      file: su-qiang-payoff.md
+    - name: suan-shuang-inspiration
+      title: 酸爽灵感挖掘
+      file: suan-shuang-inspiration.md
+    - name: sweet-shuang-combo
+      title: 甜爽结合
+      file: sweet-shuang-combo.md
+    - name: webnovel-title-naming
+      title: 文名取法
+      file: webnovel-title-naming.md
+  07-chapter:
+    name: 章节/开篇类 (Chapter Management)
+    path: .claude/skills/07-chapter/
+    skills:
+    - name: admin-protagonist-opening
+      title: 管理员主角开局
+      file: admin-protagonist-opening.md
+    - name: blurb-hook-to-chapters
+      title: 文案卖点拆章
+      file: blurb-hook-to-chapters.md
+    - name: blurb-info-density
+      title: 文案信息量
+      file: blurb-info-density.md
+    - name: chapter-break-hook
+      title: 断章卡点
+      file: chapter-break-hook.md
+    - name: chapter-core-design
+      title: 章节核心设计
+      file: chapter-core-design.md
+    - name: chapter-filler-check
+      title: 防水文检查
+      file: chapter-filler-check.md
+    - name: chapter-outline-four-items
+      title: 章纲四件套
+      file: chapter-outline-four-items.md
+    - name: chapter-pacing
+      title: 章节节奏
+      file: chapter-pacing.md
+    - name: chapter-pressure-release
+      title: 章节先压后扬
+      file: chapter-pressure-release.md
+    - name: chapter-skeleton-breakdown
+      title: 单章节奏拆解
+      file: chapter-skeleton-breakdown.md
+    - name: core-hook-self-check
+      title: 核心萌点自检
+      file: core-hook-self-check.md
+    - name: detailed-chapter-outline
+      title: 细纲拆章
+      file: detailed-chapter-outline.md
+    - name: first-three-chapters-pov
+      title: 前三章主角视角
+      file: first-three-chapters-pov.md
+    - name: first-three-chapters
+      title: 前三章节奏
+      file: first-three-chapters.md
+    - name: golden-three-chapter-design
+      title: 黄金三章设计
+      file: golden-three-chapter-design.md
+    - name: infinite-flow-opening-hook
+      title: 无限流开篇钩子
+      file: infinite-flow-opening-hook.md
+    - name: novel-launch-prep
+      title: 开坑前准备
+      file: novel-launch-prep.md
+    - name: opening-information-control
+      title: 前三章钩子与信息量控制
+      file: opening-information-control.md
+    - name: opening-sell-point-pacing
+      title: 开篇卖点节奏
+      file: opening-sell-point-pacing.md
+    - name: opening-suspense
+      title: 开篇悬念
+      file: opening-suspense.md
+    - name: retention-review
+      title: 留存率复盘
+      file: retention-review.md
+    - name: romance-blurb-templates
+      title: 感情线文案模板
+      file: romance-blurb-templates.md
+    - name: romance-opening-no-frustration
+      title: 感情文开局不憋屈
+      file: romance-opening-no-frustration.md
+    - name: selling-point-entry
+      title: 看点切入
+      file: selling-point-entry.md
+    - name: shoumodian-diagnosis
+      title: 首末点诊断
+      file: shoumodian-diagnosis.md
+    - name: three-chapter-mini-climax
+      title: 三章小高潮
+      file: three-chapter-mini-climax.md
+    - name: three-line-chapter-outline
+      title: 三线章纲
+      file: three-line-chapter-outline.md
+    - name: webnovel-blurb-writing
+      title: 网文文案写法
+      file: webnovel-blurb-writing.md
+  08-world:
+    name: 世界观/设定类 (World Building)
+    path: .claude/skills/08-world/
+    skills:
+    - name: background-pressure-design
+      title: 背景设定推动剧情
+      file: background-pressure-design.md
+    - name: big-setting-planning
+      title: 大设定梳理
+      file: big-setting-planning.md
+    - name: big-world-small-focus
+      title: 大世界写小切口
+      file: big-world-small-focus.md
+    - name: character-setting-card
+      title: 人物设定卡
+      file: character-setting-card.md
+    - name: crossover-world-fusion
+      title: 跨世界观融合
+      file: crossover-world-fusion.md
+    - name: faction-conflict-mainline
+      title: 势力矛盾搭主线
+      file: faction-conflict-mainline.md
+    - name: historical-authenticity-check
+      title: 正史背景避硬伤
+      file: historical-authenticity-check.md
+    - name: infinite-flow-instance-progression
+      title: 无限流副本递进
+      file: infinite-flow-instance-progression.md
+    - name: map-driven-plot
+      title: 地图推剧情
+      file: map-driven-plot.md
+    - name: overpowered-limiter
+      title: 强主角限制设计
+      file: overpowered-limiter.md
+    - name: premise-question-chain
+      title: 一句话设定追问
+      file: premise-question-chain.md
+    - name: profession-research
+      title: 职业文资料查找
+      file: profession-research.md
+    - name: setting-alignment
+      title: 设定不出戏
+      file: setting-alignment.md
+    - name: setting-conflict-repair
+      title: 设定冲突修补
+      file: setting-conflict-repair.md
+    - name: setting-feasibility-check
+      title: 设定能不能写
+      file: setting-feasibility-check.md
+    - name: setting-reference-research
+      title: 架空文参考资料
+      file: setting-reference-research.md
+    - name: setting-reveal
+      title: 抖设定
+      file: setting-reveal.md
+    - name: setting-rollout
+      title: 设定导入
+      file: setting-rollout.md
+    - name: world-setting-sheet
+      title: 原创世界观设定表
+      file: world-setting-sheet.md
+  09-meta:
+    name: 其他/综合类 (Meta & General)
+    path: .claude/skills/09-meta/
+    skills:
+    - name: audience-targeting
+      title: 受众定位
+      file: audience-targeting.md
+    - name: comedy-premise-design
+      title: 喜剧设定
+      file: comedy-premise-design.md
+    - name: core-hook-design
+      title: 核心梗设计
+      file: core-hook-design.md
+    - name: du-dian-bian-meng-dian
+      title: 毒点变萌点
+      file: du-dian-bian-meng-dian.md
+    - name: du-dian-check
+      title: 毒点排查
+      file: du-dian-check.md
+    - name: emotion-material-bank
+      title: 情绪素材库
+      file: emotion-material-bank.md
+    - name: fanfic-entry-point
+      title: 同人切入点
+      file: fanfic-entry-point.md
+    - name: fragment-payoff-discovery
+      title: 写片段找爽点
+      file: fragment-payoff-discovery.md
+    - name: functional-angst-design
+      title: 功能性虐点设计
+      file: functional-angst-design.md
+    - name: genre-transition-plan
+      title: 题材转型
+      file: genre-transition-plan.md
+    - name: hot-topic-selection
+      title: 热题材选题
+      file: hot-topic-selection.md
+    - name: mainline-sideline-focus
+      title: 主线复线安排
+      file: mainline-sideline-focus.md
+    - name: meng-point-design
+      title: 题材萌点设计
+      file: meng-point-design.md
+    - name: narrative-analysis-audit
+      title: 叙事分析与拆书审计
+      file: narrative-analysis-audit.md
+    - name: negative-review-triage
+      title: 差评处理
+      file: negative-review-triage.md
+    - name: opposing-viewpoint-design
+      title: 对立观点设计
+      file: opposing-viewpoint-design.md
+    - name: premise-competitiveness
+      title: 题材竞争力
+      file: premise-competitiveness.md
+    - name: premise-completion
+      title: 梗补全再列大纲
+      file: premise-completion.md
+    - name: premise-conflict-test
+      title: 选梗先看矛盾
+      file: premise-conflict-test.md
+    - name: proactive-highlight-reveal
+      title: 主动高光反转
+      file: proactive-highlight-reveal.md
+    - name: reality-to-plot
+      title: 现实灵感转剧情
+      file: reality-to-plot.md
+    - name: sitcom-writing
+      title: 情景喜剧写法
+      file: sitcom-writing.md
+    - name: small-case-ensemble
+      title: 小案件带出群像
+      file: small-case-ensemble.md
+    - name: tear-point-design
+      title: 泪点设计
+      file: tear-point-design.md
+    - name: theme-spine
+      title: 主题骨架搭建
+      file: theme-spine.md
+    - name: topic-direction-choice
+      title: 题材方向选择
+      file: topic-direction-choice.md
+    - name: trope-attraction-dissection
+      title: 题材吸引点拆解
+      file: trope-attraction-dissection.md
+    - name: trope-potential-check
+      title: 梗好不好判断
+      file: trope-potential-check.md
+    - name: trope-refresh
+      title: 反套路微创新
+      file: trope-refresh.md
+    - name: trope-setup-refresh
+      title: 老梗改设定
+      file: trope-setup-refresh.md
+    - name: unit-emotion-design
+      title: 单元情绪设计
+      file: unit-emotion-design.md
+    - name: vip-hook-chapter
+      title: 卡v章钩子
+      file: vip-hook-chapter.md
+    - name: writer-block-diagnosis
+      title: 卡文排查
+      file: writer-block-diagnosis.md
+  10-polish:
+    name: 润色/修订类 (Polish & Refinement)
+    path: .claude/skills/10-polish/
+    skills:
+    - name: anti-ai-humanize
+      title: 去AI痕迹润色
+      file: anti-ai-humanize.md
+    - name: detail-to-story
+      title: 细节扩写成故事
+      file: detail-to-story.md
+    - name: dialogue-rhythm-polish
+      title: 对话节奏打磨
+      file: dialogue-rhythm-polish.md
+    - name: liushuizhang-diagnosis
+      title: 流水账排查
+      file: liushuizhang-diagnosis.md
+    - name: manuscript-breakdown-review
+      title: 小说复盘
+      file: manuscript-breakdown-review.md
+    - name: originality-angle
+      title: 原创性切入点
+      file: originality-angle.md
+    - name: paragraph-stretching
+      title: 分段拉长
+      file: paragraph-stretching.md
+    - name: prose-polish
+      title: 文笔润色
+      file: prose-polish.md
+    - name: reader-mindset-writing
+      title: 读者思维写作
+      file: reader-mindset-writing.md
+    - name: revision-logic-sort
+      title: 改文逻辑整理
+      file: revision-logic-sort.md
+    - name: shuang-point-outline-revision
+      title: 爽点修纲
+      file: shuang-point-outline-revision.md
+    - name: wordcount-pacing
+      title: 字数节点控节奏
+      file: wordcount-pacing.md
